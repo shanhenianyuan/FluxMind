@@ -1,0 +1,13 @@
+/inbox/
+/store/
+/models/
+/work/
+.env*
+.venv/
+__pycache__/
+*.py[cod]
+*.gguf
+*.db*
+*.sqlite*
+*.zip
+.DS_Store

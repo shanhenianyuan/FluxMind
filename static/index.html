@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FluxMind · 数据整理智能体</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script src="/static/icons.js"></script>
+    <script src="/static/chart.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <div class="brand">
+          <svg width="37" height="40" viewBox="0 0 40 40">
+            <defs>
+              <linearGradient id="g" x2="1" y2="1">
+                <stop stop-color="#70faff" />
+                <stop offset="1" stop-color="#3361ff" />
+              </linearGradient>
+            </defs>
+            <path
+              fill="url(#g)"
+              d="M2 12 20 2 38 12 20 22ZM2 17 20 27 38 17V23L20 33 2 23Z"
+            />
+            <path fill="#3772ff" d="M2 27 20 37 38 27 20 40Z" /></svg
+          >FluxMind
+        </div>
+        <nav id="nav"></nav>
+        <div id="status"></div>
+        <button class="bare" title="运行设置" onclick="settings()">
+          <i data-lucide="settings"></i>
+        </button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="title">
+        <h1></h1>
+        <div class="actions">
+          <button onclick="add()">
+            <i data-lucide="folder-plus"></i>添加目录</button
+          ><button class="primary" onclick="act('scan')">
+            <i data-lucide="scan-line"></i>立即扫描
+          </button>
+        </div>
+      </div>
+      <section id="view"></section>
+    </main>
+    <dialog><div id="modal"></div></dialog>
+    <div id="toast"></div>
+    <script src="/static/graph.js"></script>
+    <script src="/static/training.js"></script>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
